@@ -76,5 +76,5 @@ if(ball.position.x>54&&Math.abs(ball.position.z)<4){score[0]++;updateScore();res
 camera.position.lerp(new THREE.Vector3(active.g.position.x*.25,27,active.g.position.z+37),.025);camera.lookAt(active.g.position.x*.2,0,0);renderer.render(scene,camera)}
 const clock=new THREE.Clock();animate();addEventListener('resize',()=>{camera.aspect=innerWidth/innerHeight;camera.updateProjectionMatrix();renderer.setSize(innerWidth,innerHeight)});
 })();
-</script>
+<script src="sim.js"></script>
 </body></html>
